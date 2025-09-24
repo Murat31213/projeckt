@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="proekt.Views.EmployeeEditDialog"
+        Title="Сотрудник" Width="400" Height="320">
+  <ScrollViewer VerticalScrollBarVisibility="Auto">
+    <StackPanel Margin="10" Spacing="8">
+      <TextBlock Text="ФИО"/>
+      <TextBox x:Name="FullNameBox"/>
+
+      <TextBlock Text="Дата рождения (ГГГГ-ММ-ДД)"/>
+      <TextBox x:Name="BirthBox"/>
+
+      <TextBlock Text="Дата приема (ГГГГ-ММ-ДД)"/>
+      <TextBox x:Name="HireBox"/>
+
+      <TextBlock Text="Дата увольнения (опционально)"/>
+      <TextBox x:Name="FireBox"/>
+
+      <TextBlock Text="Отдел Id (опционально)"/>
+      <TextBox x:Name="DeptBox"/>
+
+      <TextBlock Text="Должность Id (опционально)"/>
+      <TextBox x:Name="PosBox"/>
+
+      <StackPanel Orientation="Horizontal" Spacing="10" Margin="0,10,0,0">
+        <Button Content="Сохранить" Width="100" Click="OnSaveClick"/>
+        <Button Content="Отмена" Width="100" Click="OnCancelClick"/>
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</Window>
